@@ -1,0 +1,898 @@
+{
+  "stage1_marketing": {
+    "features": [
+      "credit_band",
+      "channel",
+      "region",
+      "prior_visit"
+    ],
+    "train_log": 150000,
+    "valid_log": 60000,
+    "value_per_1k": {
+      "no_offer": 104663.41152622616,
+      "oracle": 112517.80429646485,
+      "everyone_rate_discount": 91056.37267195481,
+      "everyone_fee_waiver": 47484.46643137917,
+      "everyone_cash_bonus": 93522.33259015031
+    },
+    "oracle_gain_pct": 7.504430302532768,
+    "policies": {
+      "response_model": {
+        "chosen_margin": 20,
+        "true_value_per_1k": 104661.50536521908,
+        "share_of_oracle_gain": -0.0002426872532136973,
+        "offer_rate": 0.00248,
+        "arm_mix": {
+          "none": 0.99752,
+          "rate_discount": 0.00248,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.0
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 106437.43737293876,
+            "true_per_1k": 104036.85976451873,
+            "share_of_oracle_gain": -0.07977087217760716
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 106788.1577390459,
+            "true_per_1k": 103945.09069460019,
+            "share_of_oracle_gain": -0.09145466144089076
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 107123.76485223566,
+            "true_per_1k": 104540.06764565315,
+            "share_of_oracle_gain": -0.015703808579622995
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 108538.94015333087,
+            "true_per_1k": 104661.50536521908,
+            "share_of_oracle_gain": -0.0002426872532136973
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 108272.033414118,
+            "true_per_1k": 104663.41152622616,
+            "share_of_oracle_gain": 0.0
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 108272.033414118,
+            "true_per_1k": 104663.41152622616,
+            "share_of_oracle_gain": 0.0
+          }
+        ],
+        "share_with_no_margin": -0.07977087217760716,
+        "best_margin_in_hindsight": 40
+      },
+      "t_learner": {
+        "chosen_margin": 20,
+        "true_value_per_1k": 104661.50536521908,
+        "share_of_oracle_gain": -0.0002426872532136973,
+        "offer_rate": 0.00248,
+        "arm_mix": {
+          "none": 0.99752,
+          "rate_discount": 0.00248,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.0
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 106626.9227489328,
+            "true_per_1k": 103785.71877120048,
+            "share_of_oracle_gain": -0.11174546278757139
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 106279.08599819159,
+            "true_per_1k": 103933.78884993827,
+            "share_of_oracle_gain": -0.0928935816722234
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 107256.53755450346,
+            "true_per_1k": 104513.73622668721,
+            "share_of_oracle_gain": -0.019056253477172738
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 108538.94015333087,
+            "true_per_1k": 104661.50536521908,
+            "share_of_oracle_gain": -0.0002426872532136973
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 108272.033414118,
+            "true_per_1k": 104663.41152622616,
+            "share_of_oracle_gain": 0.0
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 108272.033414118,
+            "true_per_1k": 104663.41152622616,
+            "share_of_oracle_gain": 0.0
+          }
+        ],
+        "share_with_no_margin": -0.11174546278757139,
+        "best_margin_in_hindsight": 40
+      },
+      "dr_learner": {
+        "chosen_margin": 20,
+        "true_value_per_1k": 104661.50536521908,
+        "share_of_oracle_gain": -0.0002426872532136973,
+        "offer_rate": 0.00248,
+        "arm_mix": {
+          "none": 0.99752,
+          "rate_discount": 0.00248,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.0
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 106939.7623797525,
+            "true_per_1k": 103724.69297999759,
+            "share_of_oracle_gain": -0.11951510112729496
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 106950.65625301328,
+            "true_per_1k": 103903.90889557693,
+            "share_of_oracle_gain": -0.0966978164788342
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 107085.6364374433,
+            "true_per_1k": 104536.21288838577,
+            "share_of_oracle_gain": -0.01619458582748317
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 108538.94015333087,
+            "true_per_1k": 104661.50536521908,
+            "share_of_oracle_gain": -0.0002426872532136973
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 108272.033414118,
+            "true_per_1k": 104663.41152622616,
+            "share_of_oracle_gain": 0.0
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 108272.033414118,
+            "true_per_1k": 104663.41152622616,
+            "share_of_oracle_gain": 0.0
+          }
+        ],
+        "share_with_no_margin": -0.11951510112729496,
+        "best_margin_in_hindsight": 40
+      }
+    }
+  },
+  "stage2_on_site": {
+    "features": [
+      "credit_band",
+      "channel",
+      "region",
+      "prior_visit",
+      "amount_k",
+      "income_k",
+      "dti",
+      "rate_checks",
+      "minutes_on_site",
+      "viewed_fee_faq",
+      "mobile"
+    ],
+    "train_log": 100000,
+    "valid_log": 60000,
+    "value_per_1k": {
+      "no_offer": 246953.61032865246,
+      "oracle": 264763.14383202617,
+      "everyone_rate_discount": 216783.5504349058,
+      "everyone_fee_waiver": 109126.91061069975,
+      "everyone_cash_bonus": 221011.9944213092,
+      "business_rule": 229420.78935374267
+    },
+    "oracle_gain_pct": 7.2116918961712395,
+    "policies": {
+      "response_model": {
+        "chosen_margin": 0,
+        "true_value_per_1k": 256862.8144746041,
+        "share_of_oracle_gain": 0.5563988604235195,
+        "offer_rate": 0.38275,
+        "arm_mix": {
+          "none": 0.61725,
+          "rate_discount": 0.303535,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.079215
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 261523.22552049055,
+            "true_per_1k": 256862.8144746041,
+            "share_of_oracle_gain": 0.5563988604235195
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 260461.18664574623,
+            "true_per_1k": 256504.82040872084,
+            "share_of_oracle_gain": 0.5362976002857719
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 260012.12008489136,
+            "true_per_1k": 255742.13036569805,
+            "share_of_oracle_gain": 0.4934727816077135
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 255968.39090330305,
+            "true_per_1k": 254059.22101282017,
+            "share_of_oracle_gain": 0.3989779228536038
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 254365.81178615094,
+            "true_per_1k": 251352.28786751942,
+            "share_of_oracle_gain": 0.24698443325501504
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 247440.3988449592,
+            "true_per_1k": 248577.32906598278,
+            "share_of_oracle_gain": 0.09117132332650647
+          }
+        ],
+        "share_with_no_margin": 0.5563988604235195,
+        "best_margin_in_hindsight": 0
+      },
+      "t_learner": {
+        "chosen_margin": 20,
+        "true_value_per_1k": 254506.3662697408,
+        "share_of_oracle_gain": 0.4240849958061845,
+        "offer_rate": 0.27054,
+        "arm_mix": {
+          "none": 0.72946,
+          "rate_discount": 0.174795,
+          "fee_waiver": 5e-06,
+          "cash_bonus": 0.09574
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 255457.1797294765,
+            "true_per_1k": 254719.690941613,
+            "share_of_oracle_gain": 0.4360631125733517
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 255484.0078705271,
+            "true_per_1k": 254938.18178497165,
+            "share_of_oracle_gain": 0.4483313083302633
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 255891.93637447793,
+            "true_per_1k": 254924.7474314138,
+            "share_of_oracle_gain": 0.44757697338065355
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 259488.9903223487,
+            "true_per_1k": 254506.3662697408,
+            "share_of_oracle_gain": 0.4240849958061845
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 256435.3145323878,
+            "true_per_1k": 253066.82503180078,
+            "share_of_oracle_gain": 0.3432551841961663
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 250353.07712817483,
+            "true_per_1k": 250498.2244831048,
+            "share_of_oracle_gain": 0.19902902868179434
+          }
+        ],
+        "share_with_no_margin": 0.4360631125733517,
+        "best_margin_in_hindsight": 5
+      },
+      "dr_learner": {
+        "chosen_margin": 0,
+        "true_value_per_1k": 253233.1273098911,
+        "share_of_oracle_gain": 0.35259300756244427,
+        "offer_rate": 0.504755,
+        "arm_mix": {
+          "none": 0.495245,
+          "rate_discount": 0.321485,
+          "fee_waiver": 0.00407,
+          "cash_bonus": 0.1792
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 252565.33449232925,
+            "true_per_1k": 253233.1273098911,
+            "share_of_oracle_gain": 0.35259300756244427
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 252126.63498439454,
+            "true_per_1k": 253535.09354669056,
+            "share_of_oracle_gain": 0.36954832179020153
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 251334.65623540248,
+            "true_per_1k": 253560.17500405913,
+            "share_of_oracle_gain": 0.3709566381486167
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 250041.84795642536,
+            "true_per_1k": 252918.25710821504,
+            "share_of_oracle_gain": 0.3349131395515044
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 249388.08893162664,
+            "true_per_1k": 251266.58905532997,
+            "share_of_oracle_gain": 0.2421724704838846
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 249020.3464562064,
+            "true_per_1k": 249381.8349168986,
+            "share_of_oracle_gain": 0.13634408715905885
+          }
+        ],
+        "share_with_no_margin": 0.35259300756244427,
+        "best_margin_in_hindsight": 10
+      }
+    }
+  },
+  "stage2_with_marketing_features_only": {
+    "features": [
+      "credit_band",
+      "channel",
+      "region",
+      "prior_visit"
+    ],
+    "train_log": 100000,
+    "valid_log": 60000,
+    "value_per_1k": {
+      "no_offer": 246953.61032865246,
+      "oracle": 264763.14383202617,
+      "everyone_rate_discount": 216783.5504349058,
+      "everyone_fee_waiver": 109126.91061069975,
+      "everyone_cash_bonus": 221011.9944213092,
+      "business_rule": 229420.78935374267
+    },
+    "oracle_gain_pct": 7.2116918961712395,
+    "policies": {
+      "response_model": {
+        "chosen_margin": 80,
+        "true_value_per_1k": 246953.61032865246,
+        "share_of_oracle_gain": 0.0,
+        "offer_rate": 0.0,
+        "arm_mix": {
+          "none": 1.0,
+          "rate_discount": 0.0,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.0
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 234343.64945925275,
+            "true_per_1k": 229188.61380135117,
+            "share_of_oracle_gain": -0.9974992620629844
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 241299.92301468572,
+            "true_per_1k": 234214.37876609975,
+            "share_of_oracle_gain": -0.7153040566806235
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 240526.46914623654,
+            "true_per_1k": 236715.6126537869,
+            "share_of_oracle_gain": -0.5748605191105155
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 244719.97054066634,
+            "true_per_1k": 244005.39695859066,
+            "share_of_oracle_gain": -0.16554130233132092
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 248649.63587270473,
+            "true_per_1k": 246943.69078416796,
+            "share_of_oracle_gain": -0.0005569794673515962
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 248779.30231286125,
+            "true_per_1k": 246953.61032865246,
+            "share_of_oracle_gain": 0.0
+          }
+        ],
+        "share_with_no_margin": -0.9974992620629844,
+        "best_margin_in_hindsight": 80
+      },
+      "t_learner": {
+        "chosen_margin": 80,
+        "true_value_per_1k": 246953.61032865246,
+        "share_of_oracle_gain": 0.0,
+        "offer_rate": 0.0,
+        "arm_mix": {
+          "none": 1.0,
+          "rate_discount": 0.0,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.0
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 230845.0255845767,
+            "true_per_1k": 228583.26446791453,
+            "share_of_oracle_gain": -1.0314894467762428
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 237557.67741499358,
+            "true_per_1k": 232974.48979579678,
+            "share_of_oracle_gain": -0.7849234529476891
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 239300.02686107473,
+            "true_per_1k": 237578.73887175307,
+            "share_of_oracle_gain": -0.5263962391335771
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 246800.36745552302,
+            "true_per_1k": 244919.91489199392,
+            "share_of_oracle_gain": -0.1141913928443588
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 247084.14545219796,
+            "true_per_1k": 246807.99381681613,
+            "share_of_oracle_gain": -0.008176323754282412
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 248779.30231286125,
+            "true_per_1k": 246953.61032865246,
+            "share_of_oracle_gain": 0.0
+          }
+        ],
+        "share_with_no_margin": -1.0314894467762428,
+        "best_margin_in_hindsight": 80
+      },
+      "dr_learner": {
+        "chosen_margin": 0,
+        "true_value_per_1k": 244833.00901576734,
+        "share_of_oracle_gain": -0.11907113190153948,
+        "offer_rate": 0.31691,
+        "arm_mix": {
+          "none": 0.68309,
+          "rate_discount": 0.19564,
+          "fee_waiver": 0.0,
+          "cash_bonus": 0.12127
+        },
+        "margin_grid": [
+          {
+            "margin": 0,
+            "ope_dr_per_1k": 249055.49507787867,
+            "true_per_1k": 244833.00901576734,
+            "share_of_oracle_gain": -0.11907113190153948
+          },
+          {
+            "margin": 5,
+            "ope_dr_per_1k": 246960.52511491496,
+            "true_per_1k": 245380.37794492522,
+            "share_of_oracle_gain": -0.08833652961371542
+          },
+          {
+            "margin": 10,
+            "ope_dr_per_1k": 243384.21211780974,
+            "true_per_1k": 245574.53901179257,
+            "share_of_oracle_gain": -0.07743444355791922
+          },
+          {
+            "margin": 20,
+            "ope_dr_per_1k": 245791.33032209522,
+            "true_per_1k": 246284.49979755364,
+            "share_of_oracle_gain": -0.03757035696482689
+          },
+          {
+            "margin": 40,
+            "ope_dr_per_1k": 248752.56453154818,
+            "true_per_1k": 246719.22829074145,
+            "share_of_oracle_gain": -0.013160481596364671
+          },
+          {
+            "margin": 80,
+            "ope_dr_per_1k": 248779.30231286125,
+            "true_per_1k": 246953.61032865246,
+            "share_of_oracle_gain": 0.0
+          }
+        ],
+        "share_with_no_margin": -0.11907113190153948,
+        "best_margin_in_hindsight": 80
+      }
+    }
+  },
+  "ope_stage2": {
+    "policies": {
+      "no_offer": {
+        "ips": 252280.72817906403,
+        "snips": 248064.5204515329,
+        "dm": 248235.62678327443,
+        "dr": 247060.67942872675,
+        "match_rate": 0.54115,
+        "ips_ci": [
+          240143.30563344754,
+          263672.2223175081
+        ],
+        "dr_ci": [
+          237220.04813601827,
+          256050.39005217186
+        ],
+        "true": 250709.5182968779
+      },
+      "everyone_rate_discount": {
+        "ips": 225950.79016344965,
+        "snips": 223602.56253538985,
+        "dm": 220362.2343417869,
+        "dr": 218337.21151470195,
+        "match_rate": 0.25378333333333336,
+        "ips_ci": [
+          213883.65392975457,
+          239104.88744168365
+        ],
+        "dr_ci": [
+          208136.93981878282,
+          230367.92116257557
+        ],
+        "true": 219778.97353923853
+      },
+      "everyone_cash_bonus": {
+        "ips": 226053.26360671042,
+        "snips": 225352.16797301656,
+        "dm": 220063.3572441294,
+        "dr": 219323.03464963514,
+        "match_rate": 0.07523333333333333,
+        "ips_ci": [
+          210050.55214199223,
+          241209.86277482114
+        ],
+        "dr_ci": [
+          205569.49645224438,
+          233930.98219411247
+        ],
+        "true": 224483.57089039165
+      },
+      "business_rule": {
+        "ips": 231435.74498934305,
+        "snips": 231207.0240623136,
+        "dm": 231240.17850581495,
+        "dr": 231635.1334275055,
+        "match_rate": 0.7757666666666667,
+        "ips_ci": [
+          227456.49995556354,
+          235308.17997368157
+        ],
+        "dr_ci": [
+          227834.55874836404,
+          235380.6456056531
+        ],
+        "true": 232271.04192345485
+      },
+      "response_model": {
+        "ips": 261523.30918673778,
+        "snips": 261566.43483549202,
+        "dm": 256165.16668825876,
+        "dr": 261523.22552049055,
+        "match_rate": 0.5861833333333333,
+        "ips_ci": [
+          249989.04534472985,
+          273061.6575509001
+        ],
+        "dr_ci": [
+          251453.2292519944,
+          270687.9665775698
+        ],
+        "true": 260594.73292939088
+      },
+      "t_learner": {
+        "ips": 267020.47667208547,
+        "snips": 262884.0572762335,
+        "dm": 253391.76070823727,
+        "dr": 259488.9903223487,
+        "match_rate": 0.57595,
+        "ips_ci": [
+          254540.66220756553,
+          279316.91128222353
+        ],
+        "dr_ci": [
+          249325.58715102763,
+          270061.54939647357
+        ],
+        "true": 258430.2515962142
+      },
+      "dr_learner": {
+        "ips": 254855.89022854858,
+        "snips": 252529.72040261765,
+        "dm": 251986.05973540904,
+        "dr": 252565.33449232925,
+        "match_rate": 0.5271833333333333,
+        "ips_ci": [
+          242182.44945358415,
+          267427.0027878264
+        ],
+        "dr_ci": [
+          241591.3787872057,
+          262583.7847201165
+        ],
+        "true": 256874.42339138073
+      }
+    },
+    "mean_abs_error_per_1k": {
+      "ips": 3097.907236125445,
+      "snips": 2595.916051449429,
+      "dm": 3266.378595019246,
+      "dr": 2454.7665493827494
+    },
+    "dr_ci_coverage": 1.0,
+    "best_by_truth": "response_model",
+    "best_by_dr": "response_model",
+    "ranking_truth": [
+      "response_model",
+      "t_learner",
+      "dr_learner",
+      "no_offer",
+      "business_rule",
+      "everyone_cash_bonus",
+      "everyone_rate_discount"
+    ],
+    "ranking_dr": [
+      "response_model",
+      "t_learner",
+      "dr_learner",
+      "no_offer",
+      "business_rule",
+      "everyone_cash_bonus",
+      "everyone_rate_discount"
+    ]
+  },
+  "ope_stage1": {
+    "policies": {
+      "no_offer": {
+        "ips": 107618.48110782956,
+        "snips": 107985.63225750509,
+        "dm": 108031.58007258196,
+        "dr": 108272.033414118,
+        "match_rate": 0.24915,
+        "ips_ci": [
+          101953.12050477155,
+          113338.26663005828
+        ],
+        "dr_ci": [
+          102345.92676825607,
+          114330.44667367899
+        ],
+        "true": 105891.54409414149
+      },
+      "everyone_rate_discount": {
+        "ips": 89627.33639470348,
+        "snips": 90174.39438731989,
+        "dm": 90077.73246357599,
+        "dr": 90242.42171865384,
+        "match_rate": 0.24848333333333333,
+        "ips_ci": [
+          84778.74491256413,
+          94544.49876927827
+        ],
+        "dr_ci": [
+          85622.84169499276,
+          95174.76180542017
+        ],
+        "true": 91853.1524020948
+      },
+      "everyone_cash_bonus": {
+        "ips": 92496.93853629139,
+        "snips": 92831.1306064747,
+        "dm": 92630.99739857635,
+        "dr": 92718.42807063782,
+        "match_rate": 0.2491,
+        "ips_ci": [
+          87832.8427033438,
+          97953.85895837967
+        ],
+        "dr_ci": [
+          87812.96466903691,
+          97957.93226692583
+        ],
+        "true": 94644.06773892697
+      },
+      "response_model": {
+        "ips": 107852.80176285199,
+        "snips": 108264.20574468178,
+        "dm": 108229.84102724525,
+        "dr": 108538.94015333087,
+        "match_rate": 0.24905,
+        "ips_ci": [
+          102200.53770180342,
+          113708.03091451757
+        ],
+        "dr_ci": [
+          102616.8630824018,
+          114661.40734074361
+        ],
+        "true": 105891.03613149388
+      },
+      "t_learner": {
+        "ips": 107852.80176285199,
+        "snips": 108264.20574468178,
+        "dm": 108229.84102724525,
+        "dr": 108538.94015333087,
+        "match_rate": 0.24905,
+        "ips_ci": [
+          102200.53770180342,
+          113708.03091451757
+        ],
+        "dr_ci": [
+          102616.8630824018,
+          114661.40734074361
+        ],
+        "true": 105891.03613149388
+      },
+      "dr_learner": {
+        "ips": 107852.80176285199,
+        "snips": 108264.20574468178,
+        "dm": 108229.84102724525,
+        "dr": 108538.94015333087,
+        "match_rate": 0.24905,
+        "ips_ci": [
+          102200.53770180342,
+          113708.03091451757
+        ],
+        "dr_ci": [
+          102616.8630824018,
+          114661.40734074361
+        ],
+        "true": 105891.03613149388
+      }
+    },
+    "mean_abs_error_per_1k": {
+      "ips": 1997.5298529648837,
+      "snips": 2117.548691692413,
+      "dm": 2157.490157427334,
+      "dr": 2310.0952895362666
+    },
+    "dr_ci_coverage": 1.0,
+    "best_by_truth": "no_offer",
+    "best_by_dr": "response_model",
+    "ranking_truth": [
+      "no_offer",
+      "response_model",
+      "t_learner",
+      "dr_learner",
+      "everyone_cash_bonus",
+      "everyone_rate_discount"
+    ],
+    "ranking_dr": [
+      "response_model",
+      "t_learner",
+      "dr_learner",
+      "no_offer",
+      "everyone_cash_bonus",
+      "everyone_rate_discount"
+    ]
+  },
+  "ab_test_stage2": {
+    "policy": "response_model",
+    "visitors_per_arm": 50000,
+    "estimated_lift_per_1k": 5585.468732705948,
+    "ci95_per_1k": [
+      -683.8232384049245,
+      11854.76070381682
+    ],
+    "true_lift_per_1k": 9836.688736086075,
+    "power": 0.8676375650832824,
+    "funding_rate_treat": 0.28274,
+    "funding_rate_control": 0.25796
+  },
+  "ab_test_stage2_large": {
+    "policy": "response_model",
+    "visitors_per_arm": 200000,
+    "estimated_lift_per_1k": 9835.225471127444,
+    "ci95_per_1k": [
+      6690.937108831883,
+      12979.513833423007
+    ],
+    "true_lift_per_1k": 9919.75440070388,
+    "power": 0.999987973327367,
+    "funding_rate_treat": 0.286665,
+    "funding_rate_control": 0.258715
+  },
+  "fairness": {
+    "chosen_policy": {
+      "group_0": {
+        "customers_share": 0.641155,
+        "any_offer_rate": 0.354586644415157,
+        "rate_discount_rate": 0.2821704580015753,
+        "cash_bonus_rate": 0.07241618641358175,
+        "funding_prob": 0.2903650311374074,
+        "funding_prob_no_offers": 0.2644313547956083
+      },
+      "group_1": {
+        "customers_share": 0.358845,
+        "any_offer_rate": 0.43306998843511824,
+        "rate_discount_rate": 0.34170742242472374,
+        "cash_bonus_rate": 0.09136256601039446,
+        "funding_prob": 0.27722072870655434,
+        "funding_prob_no_offers": 0.2454246218578723
+      },
+      "any_offer_ratio_g1_over_g0": 1.2213375637692416,
+      "discount_ratio_g1_over_g0": 1.210996448192376,
+      "true_value_per_1k": 256862.8144746041
+    },
+    "without_region": {
+      "group_0": {
+        "customers_share": 0.641155,
+        "any_offer_rate": 0.37777916416467155,
+        "rate_discount_rate": 0.2863972050440221,
+        "cash_bonus_rate": 0.09138195912064945,
+        "funding_prob": 0.2916762374510924,
+        "funding_prob_no_offers": 0.2644313547956083
+      },
+      "group_1": {
+        "customers_share": 0.358845,
+        "any_offer_rate": 0.44973456506291015,
+        "rate_discount_rate": 0.34216723097716284,
+        "cash_bonus_rate": 0.10756733408574733,
+        "funding_prob": 0.2782010293963092,
+        "funding_prob_no_offers": 0.2454246218578723
+      },
+      "any_offer_ratio_g1_over_g0": 1.1904694798543036,
+      "discount_ratio_g1_over_g0": 1.1947296445318603,
+      "true_value_per_1k": 257212.11790382778
+    },
+    "oracle": {
+      "group_0": {
+        "customers_share": 0.641155,
+        "any_offer_rate": 0.4570033767185782,
+        "rate_discount_rate": 0.3570821408239817,
+        "cash_bonus_rate": 0.09155352449875614,
+        "funding_prob": 0.3083205996004435,
+        "funding_prob_no_offers": 0.2644313547956083
+      },
+      "group_1": {
+        "customers_share": 0.358845,
+        "any_offer_rate": 0.5096211456199752,
+        "rate_discount_rate": 0.3961320347225125,
+        "cash_bonus_rate": 0.10464127966113503,
+        "funding_prob": 0.2942442057253782,
+        "funding_prob_no_offers": 0.2454246218578723
+      },
+      "any_offer_ratio_g1_over_g0": 1.1151364991637662,
+      "discount_ratio_g1_over_g0": 1.109358294448503
+    },
+    "policy": "response_model"
+  }
+}
